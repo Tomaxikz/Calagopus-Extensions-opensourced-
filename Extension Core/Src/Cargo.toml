@@ -1,0 +1,19 @@
+[package]
+name = "dev_tomaxikz_extensioncore"
+version = "0.1.5"
+description = "Admin settings, extension health, and release checks for Tomaxikz extensions."
+authors = ["Tomaxikz"]
+license = "MIT"
+edition.workspace = true
+
+[dependencies]
+shared.workspace = true
+anyhow.workspace = true
+async-trait.workspace = true
+axum.workspace = true
+hex.workspace = true
+sha2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+utoipa.workspace = true
+utoipa-axum.workspace = true

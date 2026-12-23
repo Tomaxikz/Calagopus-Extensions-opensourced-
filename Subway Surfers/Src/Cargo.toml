@@ -1,0 +1,18 @@
+[package]
+name = "dev_tomaxikz_subwaysurfersmeme"
+description = "Adds a small Subway Surfers gameplay overlay."
+authors = ["tomaxikz"]
+license-file = "LICENSE"
+version = "1.0.5"
+edition = { workspace = true }
+
+[dependencies]
+shared = { workspace = true }
+async-trait = { workspace = true }
+anyhow = { workspace = true }
+axum = { workspace = true }
+hex = { workspace = true }
+serde = { workspace = true }
+sha2 = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }

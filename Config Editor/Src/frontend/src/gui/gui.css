@@ -1,0 +1,523 @@
+.cegui-root {
+  container-type: inline-size;
+  flex: 1 1 0%;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  max-width: 100%;
+}
+
+.cegui-split {
+  flex: 1 1 0%;
+  width: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(20rem, 28rem);
+  gap: var(--mantine-spacing-md);
+}
+
+@container (max-width: 52rem) {
+  .cegui-split {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: max-content minmax(24rem, 1fr);
+  }
+
+  .cegui-preview-pane {
+    padding: var(--mantine-spacing-sm);
+  }
+}
+
+.cegui-pane {
+  min-width: 0;
+  min-height: 0;
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-md);
+}
+
+.cegui-preview-pane {
+  container-type: inline-size;
+  display: flex;
+  align-items: safe center;
+  justify-content: safe center;
+  padding: var(--mantine-spacing-lg);
+  overflow: auto;
+}
+
+.cegui-side {
+  display: flex;
+  flex-direction: column;
+}
+
+.cegui-side-head {
+  padding: var(--mantine-spacing-sm);
+  border-bottom: 1px solid var(--mantine-color-default-border);
+}
+
+.cegui-side-body {
+  flex: 1 1 0%;
+  min-height: 0;
+}
+
+.cegui-pad {
+  padding: var(--mantine-spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--mantine-spacing-xs);
+  min-width: 0;
+}
+
+.cegui-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--mantine-spacing-xs);
+  min-width: 0;
+}
+
+.cegui-grow {
+  flex: 1 1 8rem;
+  min-width: 0;
+}
+
+.cegui-dim {
+  color: var(--mantine-color-dimmed);
+  font-size: var(--mantine-font-size-xs);
+}
+
+.cegui-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--mantine-spacing-xs);
+}
+
+.cegui-stage {
+  --slot: clamp(30px, calc((100cqw - 1rem) / 9.4), 54px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--mantine-spacing-sm);
+  min-width: 0;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.cegui-chest {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: calc(var(--slot) * 0.17);
+  background: #c6c6c6;
+  border: 3px solid;
+  border-color: #ffffff #555555 #555555 #ffffff;
+  box-shadow:
+    0 0 0 2px #000000,
+    0 6px 18px rgba(0, 0, 0, 0.35);
+  user-select: none;
+}
+
+.cegui-chest-title {
+  min-height: calc(var(--slot) * 0.4);
+  padding: 0 calc(var(--slot) * 0.05) calc(var(--slot) * 0.12);
+  font-family: "Minecraft", "Courier New", ui-monospace, monospace;
+  font-size: calc(var(--slot) * 0.3);
+  line-height: 1.2;
+  color: #404040;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: calc(var(--slot) * 9);
+}
+
+.cegui-chest-title .cegui-text span {
+  text-shadow: none !important;
+}
+
+.cegui-grid {
+  display: grid;
+  gap: 0;
+  width: max-content;
+}
+
+.cegui-slot {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--slot);
+  height: var(--slot);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: #8b8b8b;
+  box-shadow:
+    inset calc(var(--slot) * 0.055) calc(var(--slot) * 0.055) 0 #373737,
+    inset calc(var(--slot) * -0.055) calc(var(--slot) * -0.055) 0 #ffffff;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  touch-action: none;
+}
+
+.cegui-slot:hover {
+  background: #a3a3a3;
+}
+
+.cegui-slot:focus-visible {
+  outline: 2px solid var(--mantine-primary-color-filled);
+  outline-offset: -2px;
+}
+
+.cegui-slot[data-selected="true"] {
+  outline: 2px solid #ffd54a;
+  outline-offset: -2px;
+  background: #b4a56a;
+}
+
+.cegui-slot[data-multi="true"] {
+  outline: 2px dashed #ffd54a;
+  outline-offset: -2px;
+}
+
+.cegui-slot[data-over="true"] {
+  background: #7fbf7f;
+}
+
+.cegui-slot[data-dragging="true"] {
+  opacity: 0.35;
+}
+
+.cegui-slot[data-disabled="true"] {
+  background: #5a5a5a;
+  cursor: not-allowed;
+}
+
+.cegui-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 78%;
+  height: 78%;
+  pointer-events: none;
+}
+
+.cegui-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.cegui-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border: 2px solid rgba(0, 0, 0, 0.45);
+  font-family: "Minecraft", "Courier New", ui-monospace, monospace;
+  font-weight: 700;
+  font-size: calc(var(--slot) * 0.4);
+  color: #fff;
+  text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.7);
+  box-sizing: border-box;
+}
+
+.cegui-glint {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(170, 100, 255, 0.55) 45%,
+    rgba(255, 255, 255, 0.35) 52%,
+    transparent 70%
+  );
+  background-size: 250% 100%;
+  mix-blend-mode: screen;
+  animation: cegui-glint 3s linear infinite;
+}
+
+@keyframes cegui-glint {
+  from {
+    background-position: 160% 0;
+  }
+
+  to {
+    background-position: -60% 0;
+  }
+}
+
+.cegui-count {
+  position: absolute;
+  right: calc(var(--slot) * 0.06);
+  bottom: calc(var(--slot) * 0.02);
+  font-family: "Minecraft", "Courier New", ui-monospace, monospace;
+  font-size: calc(var(--slot) * 0.3);
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+  text-shadow: calc(var(--slot) * 0.04) calc(var(--slot) * 0.04) 0 #3f3f3f;
+  pointer-events: none;
+}
+
+.cegui-tip {
+  position: fixed;
+  z-index: 10000;
+  max-width: min(28rem, 90vw);
+  padding: 6px 8px;
+  border: 2px solid #2a0f5a;
+  border-radius: 2px;
+  background: rgba(16, 0, 16, 0.94);
+  box-shadow: inset 0 0 0 1px rgba(80, 0, 255, 0.35);
+  font-family: "Minecraft", "Courier New", ui-monospace, monospace;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: #fff;
+  pointer-events: none;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cegui-tip-line {
+  min-height: 1.1em;
+}
+
+.cegui-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cegui-ghost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: calc(var(--slot) * 0.8);
+  height: calc(var(--slot) * 0.8);
+  background: rgba(255, 255, 255, 0.5);
+  box-shadow: 0 0 0 2px #000;
+  pointer-events: none;
+}
+
+.cegui-texteditor {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.cegui-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cegui-toolbar-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+.cegui-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.cegui-swatch {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.cegui-swatch:hover {
+  transform: scale(1.15);
+}
+
+.cegui-hex {
+  width: 9.5rem;
+}
+
+.cegui-placeholder-select {
+  width: 8.5rem;
+}
+
+.cegui-gradient {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cegui-gradient-bar {
+  height: 14px;
+  border-radius: 4px;
+  border: 1px solid var(--mantine-color-default-border);
+}
+
+.cegui-style-glyph {
+  font-size: 0.8rem;
+  line-height: 1;
+}
+
+.cegui-style-bold {
+  font-weight: 700;
+}
+
+.cegui-style-italic {
+  font-style: italic;
+}
+
+.cegui-style-underlined {
+  text-decoration: underline;
+}
+
+.cegui-style-strikethrough {
+  text-decoration: line-through;
+}
+
+.cegui-text-preview {
+  padding: 6px 8px;
+  border-radius: var(--mantine-radius-sm);
+  background: #1a1a1a;
+  font-family: "Minecraft", "Courier New", ui-monospace, monospace;
+  font-size: 0.9rem;
+  min-height: 2rem;
+  overflow: hidden;
+}
+
+.cegui-action {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  padding: var(--mantine-spacing-xs);
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-sm);
+}
+
+.cegui-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.cegui-yaml {
+  max-height: 12rem;
+  margin: 0;
+  overflow: auto;
+  padding: 6px 8px;
+  border-radius: var(--mantine-radius-sm);
+  background: var(--mantine-color-default-hover);
+  font-size: 0.75rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cegui-diff {
+  max-height: 60vh;
+  overflow: auto;
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: var(--mantine-radius-sm);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+}
+
+.cegui-diff-line {
+  display: grid;
+  grid-template-columns: 3rem 3rem 1.2rem minmax(0, 1fr);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cegui-diff-line > span:nth-child(-n + 2) {
+  padding: 0 4px;
+  text-align: right;
+  color: var(--mantine-color-dimmed);
+  user-select: none;
+}
+
+.cegui-diff-line[data-kind="add"] {
+  background: rgba(64, 192, 87, 0.18);
+}
+
+.cegui-diff-line[data-kind="remove"] {
+  background: rgba(250, 82, 82, 0.18);
+}
+
+.cegui-diff-skip {
+  padding: 2px 8px;
+  text-align: center;
+  color: var(--mantine-color-dimmed);
+  background: var(--mantine-color-default-hover);
+}
+
+.cegui-hint {
+  font-size: var(--mantine-font-size-xs);
+}
+
+.cegui-tip-static {
+  position: static;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.cegui-lore-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+}
+
+.cegui-lore-row > .cegui-texteditor {
+  flex: 1 1 0%;
+}
+
+.cegui-lore-tools {
+  display: flex;
+  flex-shrink: 0;
+  padding-top: 4px;
+}
+
+.cegui-section-label {
+  font-size: var(--mantine-font-size-sm);
+  font-weight: 500;
+}
+
+.cegui-option {
+  display: flex;
+  align-items: center;
+  gap: var(--mantine-spacing-sm);
+  min-width: 0;
+}
+
+.cegui-option-icon {
+  --slot: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+}
+
+.cegui-option-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  image-rendering: pixelated;
+}
+
+.cegui-option-label {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

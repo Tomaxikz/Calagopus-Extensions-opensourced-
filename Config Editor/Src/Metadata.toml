@@ -1,0 +1,60 @@
+package_name = "dev.tomaxikz.configeditor"
+name = "Config Editor"
+panel_version = ">=1.2.0"
+
+license_text = '''
+Tomaxikz Extension License 1.0
+
+Copyright (c) 2026 Tomáš Labanc
+
+Config Editor for Calagopus (dev.tomaxikz.configeditor)
+The separate MIT notice for Extension Core is in LICENSE-Extension-Core.
+
+What you may do
+
+You may use, run, host, copy, modify, combine, publish, distribute, sublicense
+and sell the covered software and documentation, free of royalties, subject
+to the terms below. You may use it on your own systems and in commercial
+services. You do not have to publish your changes or your own source code.
+
+When you distribute the software or any part of it, keep this license and
+the applicable copyright notices with the copy. These terms continue to
+apply to the covered code, including through a fork or sublicense.
+
+Credit required for sales
+
+You may sell a copy or license only if you clearly credit the original source.
+This applies to the whole extension and to any portion you copy or adapt,
+even a single snippet, whether sold as source, compiled code, a modified
+version, a subscription license, or part of a larger product or bundle.
+
+For each extension used, the credit must meet all three requirements.
+
+1. Name Tomaxikz and the original extension.
+2. Identify the code or feature you used, or say you used the whole extension.
+3. Link directly to the original source repository or source file published
+   by Tomaxikz. If no public source link is available, give the original
+   package ID from Metadata.toml and the version from Cargo.toml instead.
+
+Show the credit prominently in each sales listing before purchase. For a
+direct sale without a listing, include it in the written offer before the
+buyer agrees to pay. Also include the credit with the delivered product,
+in its files or documentation. A notice visible only after purchase is
+insufficient. You may claim credit for your own work, but you may not
+present the original code as your own.
+
+Free distribution requires no sales credit. Charging for hosting, setup,
+maintenance or support alone does not count as a sale of the software.
+
+Scope and warranty
+
+Extension Core and the code reused from it, including its SDK and installer
+helpers, remain under the MIT license. Third-party components retain their
+own licenses. This license applies only to material the copyright holders
+offer under it and does not limit rights you have independently under law.
+
+The software comes as is, without warranties of any kind, including fitness
+for a particular purpose, merchantability or non-infringement. To the extent
+permitted by law, the authors and copyright holders are not liable for claims,
+losses or damages arising from the software or its use.
+'''

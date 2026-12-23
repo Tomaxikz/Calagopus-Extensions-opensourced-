@@ -1,0 +1,40 @@
+[package]
+license-file = "LICENSE"
+name = "dev_tomaxikz_filetools"
+description = "File manager and editor utilities: media players, file icons and more."
+authors = ["Tomaxiky"]
+version = "0.1.3"
+edition = { workspace = true }
+
+[dependencies]
+shared = { workspace = true }
+anyhow = { workspace = true }
+async-trait = { workspace = true }
+axum = { workspace = true }
+chrono = { workspace = true }
+compact_str = { workspace = true }
+garde = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tracing = { workspace = true }
+urlencoding = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+uuid = { workspace = true }
+image = { version = "0.25.5", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp", "ico", "tiff", "tga", "qoi", "pnm"] }
+tokio = { workspace = true }
+futures-util = { workspace = true }
+wings-api = { workspace = true }
+sqlx = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+rand = { workspace = true }
+base64 = { workspace = true }
+url = { version = "2.5.8", features = ["serde"] }
+indexmap = { workspace = true }
+quick-xml = { workspace = true }
+zip = { version = "8.0.0", default-features = false, features = ["deflate"] }
+lopdf = { version = "0.38", default-features = false }
+ttf-parser = { version = "0.25", default-features = false, features = ["std", "opentype-layout"] }
+subsetter = "0.2"

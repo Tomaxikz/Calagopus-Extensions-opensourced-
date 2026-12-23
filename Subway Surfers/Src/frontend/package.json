@@ -1,0 +1,13 @@
+{
+  "name": "dev-tomaxikz-subwaysurfersmeme",
+  "private": true,
+  "license": "SEE LICENSE IN ../LICENSE",
+  "version": "1.0.5",
+  "type": "module",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "dependencies": {
+    "js-sha256": "0.11.1",
+    "shared": "workspace:*"
+  }
+}

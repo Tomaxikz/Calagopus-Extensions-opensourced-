@@ -1,0 +1,31 @@
+.subway-brainrot-window {
+  --subway-brainrot-crop: 54px;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #050505;
+  container-type: size;
+}
+
+.subway-brainrot-window__video {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  width: calc(max(100cqw, 100cqh * 9 / 16) + var(--subway-brainrot-crop) * 1.125);
+  height: calc(max(100cqh, 100cqw * 16 / 9) + var(--subway-brainrot-crop) * 2);
+  border: 0;
+  transform: translate(-50%, -50%);
+}
+
+@media (width <= 760px) {
+  .subway-brainrot-window {
+    --subway-brainrot-crop: 42px;
+  }
+}
+
+@media print {
+  .subway-brainrot-window {
+    display: none;
+  }
+}

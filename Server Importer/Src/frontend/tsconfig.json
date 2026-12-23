@@ -1,0 +1,8 @@
+{
+  "extends": "../../../frontend/tsconfig.json",
+  "compilerOptions": {
+    "paths": { "@/*": ["../../../frontend/src/*"] },
+    "types": ["../../../frontend/src/vite-env.d.ts"]
+  },
+  "include": ["src", "../../../frontend/src/virtual.d.ts"]
+}

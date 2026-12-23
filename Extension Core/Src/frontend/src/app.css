@@ -1,0 +1,16 @@
+#sidebar-content a[href^="/admin/tomaxikz-manager"] .mantine-Button-root,
+#sidebar-content a[href^="/admin/tomaxikz-manager"] .mantine-Button-root:hover,
+#sidebar-content a[href^="/admin/tomaxikz-manager"] .mantine-Button-root.active {
+  background-color: #213658 !important;
+  background-image: url("./assets/manager-sidebar.gif") !important;
+  background-repeat: repeat !important;
+  background-size: 144px 36px !important;
+  background-position: left top !important;
+  image-rendering: pixelated;
+  color: #ffffff !important;
+  border: 1px solid #3d5f8f !important;
+}
+
+#sidebar-content a[href^="/admin/tomaxikz-manager"] .mantine-Button-root.active {
+  border-color: #8fb8f0 !important;
+}

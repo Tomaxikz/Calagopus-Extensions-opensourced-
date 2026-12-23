@@ -1,0 +1,15 @@
+node_modules
+target/
+dist/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+AGENTS.md
+.oxlintrc.json

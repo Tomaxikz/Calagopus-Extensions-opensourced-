@@ -1,0 +1,13 @@
+{
+  "name": "extension",
+  "private": true,
+  "license": "MIT",
+  "version": "0.0.0",
+  "type": "module",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "dependencies": {
+    "shared": "workspace:*",
+    "js-sha256": "0.11.1"
+  }
+}

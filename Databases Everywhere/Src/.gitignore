@@ -1,0 +1,9 @@
+/docs/
+/scripts/
+/target/
+.env
+.env.*
+!.env.example
+*.log
+*.key
+*.pem
